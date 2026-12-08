@@ -1,3 +1,4 @@
+
 - [Chanel Benard](https://github.com/chanelbenard)
 [more-so](https://github.com/more-so)- am i
 [Alok](https://github.com/alokj8585-eng)- hi I am Alok from zenith.
@@ -17,6 +18,7 @@
 - [Aman](https://github.com/theamankumarsingh) - Hey there :wave:
 - [png-party](https://github.com/png-party) - pngparty was here to add to your open source project...
 - [adam](https://github.com/adamINKA) - Hello World :>
+-  [timmerjamshed](https://github.com/timmerjamshed) - Hello, my very fist contribution.
 - [Matt Randall](https://github.com/mrandall326) - Hello! This is my first open-source contribution!
 -[Kushal](https://github.com/kushal0792) - learning something new daily!
 - [Siyanbola Samuel](https://github.com/Sammy-Softway) - Excited to make my first open-source contribution!
@@ -9259,7 +9261,7 @@ hi yogi was hear.
 - [aoyawale](https://github.com/aoyawale) - Hola!
 - [AlexBell](https://github.com/AlexanderMBell) - 12/1/2026
 - [gagann1] - build to scale
-- [aaryann](https://github.com/rnnoob) - My first open source contribution!
+- [aaryann](https://github.com/rnnoob) - My first open source contribution!, 
 - [yashverma-cyber](https://github.com/yashverma-cyber) - Starting of a new Journey in OSC!
 [Om Mehta](https://github.com/omji48)
 - [Lee](https://github.com/naranguia11) - My first contribution!
@@ -9273,3 +9275,4 @@ hi yogi was hear.
 - [Miikka](https://github.com/Miikka11212) -making my first contribution
 - [Akshata Mishra] (https://github.com/akshatamishra79-svg) - First contribution
 - [Vampy] (https://github.com/vampy-pandya) - Restarting my learning process
+- [timmerjamshed](https://github.com/timmerjamshed) - Hello, this is my first open-source contribution!
